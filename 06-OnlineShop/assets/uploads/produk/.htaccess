@@ -1,0 +1,8 @@
+# Folder ini hanya untuk menyimpan gambar produk.
+# 1) Jangan tampilkan daftar isi folder di browser
+Options -Indexes
+
+# 2) Jangan izinkan file script (misalnya .php) dijalankan dari folder ini
+<FilesMatch "\.(php\d?|phtml|phar|cgi|pl|py|sh)$">
+	Require all denied
+</FilesMatch>
