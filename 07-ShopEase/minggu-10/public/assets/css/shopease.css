@@ -1,0 +1,85 @@
+/* ===== Gaya khusus ShopEase (di atas Bootstrap 5) ===== */
+:root {
+    --shop: #0f766e;          /* hijau toska (warna utama) */
+    --shop-dark: #115e59;
+    --shop-light: #5eead4;
+    --shop-soft: #f0fdfa;
+    --accent: #f59e0b;        /* kuning (aksen) */
+}
+
+body { color: #1f2937; }
+a { color: var(--shop); }
+
+/* Warna merek */
+.text-shop { color: var(--shop) !important; }
+.text-shop-light { color: var(--shop-light) !important; }
+.bg-shop-soft { background: var(--shop-soft); }
+.link-shop { color: var(--shop); text-decoration: none; font-weight: 600; font-size: .9rem; }
+.link-shop:hover { color: var(--shop-dark); }
+
+.btn-shop { background: var(--shop); border-color: var(--shop); color: #fff; }
+.btn-shop:hover, .btn-shop:focus { background: var(--shop-dark); border-color: var(--shop-dark); color: #fff; }
+.btn-shop:disabled { background: var(--shop); border-color: var(--shop); opacity: .55; }
+.btn-outline-shop { border-color: var(--shop); color: var(--shop); }
+.btn-outline-shop:hover { background: var(--shop); color: #fff; }
+
+/* Navbar */
+.brand-mark {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 34px; height: 34px; border-radius: 10px;
+    background: var(--shop); color: #fff;
+}
+.navbar .nav-link { font-weight: 500; }
+.navbar .nav-link.active { color: var(--shop) !important; }
+
+/* Banner promosi */
+.banner { min-height: 320px; display: flex; align-items: center; }
+.banner-1 { background: linear-gradient(120deg, #0f766e, #14b8a6); }
+.banner-2 { background: linear-gradient(120deg, #1e3a8a, #6366f1); }
+.banner-3 { background: linear-gradient(120deg, #9a3412, #f59e0b); }
+.banner-icon { font-size: 9rem; color: rgba(255, 255, 255, .35); }
+
+/* Warna per kategori (kartu kategori & gambar produk) */
+.thumb-elektronik  { background: linear-gradient(135deg, #e0e7ff, #c7d2fe); color: #3730a3; }
+.thumb-fashion     { background: linear-gradient(135deg, #fce7f3, #fbcfe8); color: #9d174d; }
+.thumb-aksesoris   { background: linear-gradient(135deg, #fef3c7, #fde68a); color: #92400e; }
+.thumb-rumah-dapur { background: linear-gradient(135deg, #ccfbf1, #99f6e4); color: #115e59; }
+
+/* Kartu kategori */
+.category-card {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem;
+    height: 130px; border-radius: 1rem; text-decoration: none; transition: transform .15s;
+}
+.category-card i { font-size: 2.2rem; }
+.category-card:hover { transform: translateY(-3px); }
+
+/* Kartu produk */
+.product-card { border-radius: 1rem; overflow: hidden; transition: transform .15s, box-shadow .15s; }
+.product-card:hover { transform: translateY(-3px); box-shadow: 0 .5rem 1.25rem rgba(0, 0, 0, .08) !important; }
+.product-thumb {
+    position: relative; display: flex; align-items: center; justify-content: center;
+    height: 170px; text-decoration: none;
+}
+.product-thumb i { font-size: 3.5rem; }
+.product-thumb-lg { height: 360px; }
+.product-thumb-lg i { font-size: 8rem; }
+
+/* Keunggulan, nilai, statistik, kontak */
+.feature-icon, .value-card i, .contact-info i {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 56px; height: 56px; border-radius: 50%;
+    background: var(--shop-soft); color: var(--shop); font-size: 1.5rem;
+}
+.value-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1.5rem; }
+.stat-box { background: var(--shop-soft); border-radius: 1rem; padding: 1.25rem .5rem; }
+.contact-info { display: flex; gap: 1rem; align-items: center; }
+.contact-info i { flex-shrink: 0; width: 48px; height: 48px; font-size: 1.25rem; }
+
+/* Ajakan ke katalog */
+.cta-band { background: linear-gradient(120deg, var(--shop-dark), var(--shop)); }
+
+/* Footer */
+.footer-shop { background: #0b1f1d; color: #9ca3af; }
+.footer-shop a { color: #9ca3af; text-decoration: none; }
+.footer-shop a:hover { color: #fff; }
+.footer-shop li { margin-bottom: .35rem; }
