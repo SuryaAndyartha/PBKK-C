@@ -1,0 +1,132 @@
+/* ===== Gaya khusus ShopEase (di atas Bootstrap 5) ===== */
+:root {
+    --shop: #0f766e;          /* hijau toska (warna utama) */
+    --shop-dark: #115e59;
+    --shop-light: #5eead4;
+    --shop-soft: #f0fdfa;
+    --accent: #f59e0b;        /* kuning (aksen) */
+}
+
+body { color: #1f2937; }
+a { color: var(--shop); }
+
+/* Warna merek */
+.text-shop { color: var(--shop) !important; }
+.text-shop-light { color: var(--shop-light) !important; }
+.bg-shop-soft { background: var(--shop-soft); }
+.link-shop { color: var(--shop); text-decoration: none; font-weight: 600; font-size: .9rem; }
+.link-shop:hover { color: var(--shop-dark); }
+
+.btn-shop { background: var(--shop); border-color: var(--shop); color: #fff; }
+.btn-shop:hover, .btn-shop:focus { background: var(--shop-dark); border-color: var(--shop-dark); color: #fff; }
+.btn-shop:disabled { background: var(--shop); border-color: var(--shop); opacity: .55; }
+.btn-outline-shop { border-color: var(--shop); color: var(--shop); }
+.btn-outline-shop:hover { background: var(--shop); color: #fff; }
+
+/* Navbar */
+.brand-mark {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 34px; height: 34px; border-radius: 10px;
+    background: var(--shop); color: #fff;
+}
+.navbar .nav-link { font-weight: 500; }
+.navbar .nav-link.active { color: var(--shop) !important; }
+
+/* Banner promosi */
+.banner { min-height: 320px; display: flex; align-items: center; }
+.banner-1 { background: linear-gradient(120deg, #0f766e, #14b8a6); }
+.banner-2 { background: linear-gradient(120deg, #1e3a8a, #6366f1); }
+.banner-3 { background: linear-gradient(120deg, #9a3412, #f59e0b); }
+.banner-icon { font-size: 9rem; color: rgba(255, 255, 255, .35); }
+
+/* Warna per kategori (kartu kategori & gambar produk) */
+.thumb-elektronik  { background: linear-gradient(135deg, #e0e7ff, #c7d2fe); color: #3730a3; }
+.thumb-fashion     { background: linear-gradient(135deg, #fce7f3, #fbcfe8); color: #9d174d; }
+.thumb-aksesoris   { background: linear-gradient(135deg, #fef3c7, #fde68a); color: #92400e; }
+.thumb-rumah-dapur { background: linear-gradient(135deg, #ccfbf1, #99f6e4); color: #115e59; }
+
+/* Kartu kategori */
+.category-card {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .5rem;
+    height: 130px; border-radius: 1rem; text-decoration: none; transition: transform .15s;
+}
+.category-card i { font-size: 2.2rem; }
+.category-card:hover { transform: translateY(-3px); }
+
+/* Kartu produk */
+.product-card { border-radius: 1rem; overflow: hidden; transition: transform .15s, box-shadow .15s; }
+.product-card:hover { transform: translateY(-3px); box-shadow: 0 .5rem 1.25rem rgba(0, 0, 0, .08) !important; }
+.product-thumb {
+    position: relative; display: flex; align-items: center; justify-content: center;
+    height: 170px; text-decoration: none;
+}
+.product-thumb i { font-size: 3.5rem; }
+.product-thumb-lg { height: 360px; }
+.product-thumb-lg i { font-size: 8rem; }
+
+/* Keunggulan, nilai, statistik, kontak */
+.feature-icon, .value-card i, .contact-info i {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 56px; height: 56px; border-radius: 50%;
+    background: var(--shop-soft); color: var(--shop); font-size: 1.5rem;
+}
+.value-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1.5rem; }
+.stat-box { background: var(--shop-soft); border-radius: 1rem; padding: 1.25rem .5rem; }
+.contact-info { display: flex; gap: 1rem; align-items: center; }
+.contact-info i { flex-shrink: 0; width: 48px; height: 48px; font-size: 1.25rem; }
+
+/* Ajakan ke katalog */
+.cta-band { background: linear-gradient(120deg, var(--shop-dark), var(--shop)); }
+
+/* Footer */
+.footer-shop { background: #0b1f1d; color: #9ca3af; }
+.footer-shop a { color: #9ca3af; text-decoration: none; }
+.footer-shop a:hover { color: #fff; }
+.footer-shop li { margin-bottom: .35rem; }
+
+/* Gambar produk (jika ada) mengisi kotak thumbnail */
+.product-thumb img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Pagination dengan warna merek */
+.pagination .page-link { color: var(--shop); }
+.pagination .page-item.active .page-link { background: var(--shop); border-color: var(--shop); color: #fff; }
+
+/* ===== Halaman admin & login (Minggu 12) ===== */
+.login-body { background: linear-gradient(135deg, var(--shop-dark), #14b8a6); }
+.admin-body { background: #f3f4f6; }
+/* !important + dua class: mengalahkan .offcanvas-lg Bootstrap yang membuat latar transparan di layar lebar */
+.admin-body .admin-sidebar { background-color: #0b1f1d !important; }
+@media (min-width: 992px) {
+    .admin-sidebar { width: 240px; min-height: 100vh; position: sticky; top: 0; flex-shrink: 0; }
+}
+.admin-sidebar .nav-link { color: #cbd5e1; border-radius: .5rem; }
+.admin-sidebar .nav-link:hover { color: #fff; background: rgba(255, 255, 255, .06); }
+.admin-sidebar .nav-link.active { background: var(--shop); color: #fff; }
+.admin-main { min-width: 0; }
+
+.stat-card {
+    display: flex; align-items: center; gap: 1rem;
+    background: #fff; border-radius: 1rem; padding: 1.1rem 1.25rem; box-shadow: 0 .125rem .25rem rgba(0, 0, 0, .06);
+}
+.stat-card i {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 48px; height: 48px; border-radius: .75rem; font-size: 1.4rem;
+    background: var(--shop-soft); color: var(--shop);
+}
+.stat-card.stat-danger i { background: #fef2f2; color: #dc2626; }
+
+.icon-box {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 40px; height: 40px; border-radius: .6rem; font-size: 1.2rem;
+    background: var(--shop-soft); color: var(--shop);
+}
+.icon-option { width: 84px; padding: .5rem .25rem; }
+.icon-option i { font-size: 1.4rem; }
+.btn-check:checked + .btn-outline-shop { background: var(--shop); color: #fff; }
+
+.admin-thumb { width: 56px; height: 56px; object-fit: cover; border-radius: .5rem; }
+.admin-thumb-lg { width: 96px; height: 96px; }
+.admin-thumb-empty {
+    display: inline-flex; align-items: center; justify-content: center;
+    background: #e5e7eb; color: #9ca3af; font-size: 1.3rem;
+}

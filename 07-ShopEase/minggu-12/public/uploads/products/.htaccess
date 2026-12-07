@@ -1,0 +1,5 @@
+# Folder gambar produk: jangan tampilkan isi folder & jangan jalankan script
+Options -Indexes
+<FilesMatch "\.(php\d?|phtml|phar|cgi|pl|py|sh)$">
+    Require all denied
+</FilesMatch>
